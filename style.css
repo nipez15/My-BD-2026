@@ -1,6 +1,6 @@
 * { box-sizing: border-box; }
 :root {
-  --ink: #171717; --paper: #f5f3ee; --muted: #77756f; --line: #dedbd3;
+  --ink: #101d35; --paper: #f7f9fc; --muted: #69778d; --line: #dce3ed;
   --serif: "Playfair Display", Georgia, serif; --sans: "DM Sans", Arial, sans-serif;
 }
 html { scroll-behavior: smooth; }
