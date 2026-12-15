@@ -1,6 +1,6 @@
 // The Tally URL will be added here before launch.
 // Example: const TALLY_FORM_URL = "https://tally.so/r/your-form-id";
-const TALLY_FORM_URL = "";
+const TALLY_FORM_URL = "https://forms.gle/mqHbA9xspaK42dbK8";
 
 const feedbackLink = document.getElementById("feedback-link");
 const feedbackNote = document.getElementById("feedback-note");
